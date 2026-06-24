@@ -1,0 +1,60 @@
+1.Corn:
+0 Blight
+1 Common Rust
+2 Gray Leaf Spot
+3 Healthy
+
+2.Cotton:
+0 Bacterial Blight
+1 Curl virus
+2 Fusarium Wilt
+3 Healthy
+
+3.Potato
+0 Early Blight
+1 healthy
+2 Late Blight
+
+4.Rice -*
+0 : Bacterial Leaf Blight
+1 : Brown Spot
+2 : False Smut
+3 : Healthy
+4 : Leaf Blast
+5 : Sheath Blight
+6 : Tungro
+
+
+5.Sugarcane -*
+0 : Brown Rust
+1 : Healthy
+2 : Mite Infestation
+3 : Red Spot
+4 : Woolly Aphid
+5 : Yellow Leaf
+
+6.Tomato:
+0 Bacterial Spot
+1 Early Blight
+2 Healthy
+3 Late Blight
+4 Leaf Mold
+5 Mosaic Virus
+6 Septoria Leaf Spot
+7 Spider Mites
+8 Target Spot
+9 Yellow Leaf Curl Virus
+
+
+
+7.Wheat -*
+0 : Brown Rust
+1 : Healthy
+2 : Loose Smut
+3 : Septoria
+4 : Yellow Rust
+
+
+
+
+

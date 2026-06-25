@@ -184,6 +184,11 @@ Image → Custom CNN built from scratch → Disease name
 Two deliberate choices — building the CNN from scratch to understand the architecture deeply, and adding the knowledge base layer to make the output actionable for farmers.
 
 ---
+## 🚀 Live Demo
+
+🔗 **Live App:** https://cropguard1.streamlit.app/
+
+---
 
 ## Author
 

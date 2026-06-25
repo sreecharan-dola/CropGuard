@@ -1,3 +1,5 @@
 notes&stuff/
 testing_data/
 training_data/
+*.pyc
+__pycache__/
